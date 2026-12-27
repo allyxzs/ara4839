@@ -1,0 +1,33 @@
+{
+ "n": 4839,
+ "name": "Tailoring Curator",
+ "function": "tailoring curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#64dfdf",
+ "layout": "atelier",
+ "port": 48390,
+ "defaults": [
+  44.0,
+  11.0,
+  2.0,
+  8.0
+ ],
+ "result": [
+  33.0,
+  4.12,
+  27.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (fittings and garments)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M44 18 l16 14 16 -14 18 22 -14 10 v52 H40 V50 L26 40 Z\" fill=\"none\" stroke=\"#64dfdf\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M60 32 v70 M48 58 h6 M48 74 h6\" stroke=\"#64dfdf\" stroke-width=\"4\"/></svg>"
+}
